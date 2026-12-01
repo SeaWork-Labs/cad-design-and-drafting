@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "kind": "plan",
+  "instruction": "Example drawing: a rectangular outline with one circular opening and its native diameter, on an A4 landscape sheet. Output DXF and PDF.",
+  "sourceFiles": [],
+  "exactEntityViews": [
+    {
+      "id": "view.sheet-1",
+      "layout": "S1",
+      "entityIds": ["geometry.outline", "geometry.hole-1", "dimension.hole-1"],
+      "paddingMm": 10
+    }
+  ],
+  "requirements": {
+    "command": "draw",
+    "outputs": ["dxf", "pdf"],
+    "requiredOutputPaths": ["example-plate.dxf", "example-plate.pdf"],
+    "requiredDocument": {
+      "unit": "mm",
+      "standard": "enterprise",
+      "precision": 0.1,
+      "angleUnit": "deg"
+    },
+    "exactEntities": {
+      "layout.sheet-1": {
+        "type": "layout",
+        "layer": "PAPER",
+        "properties": {
+          "name": "S1",
+          "paperSize": "A4",
+          "scale": 1,
+          "orientation": "landscape"
+        }
+      },
+      "geometry.outline": {
+        "type": "polyline2d",
+        "layer": "OUTLINE",
+        "properties": {
+          "vertices": [[80, 70], [220, 70], [220, 140], [80, 140]],
+          "closed": true
+        }
+      },
+      "geometry.hole-1": {
+        "type": "circle",
+        "layer": "HOLE",
+        "properties": {
+          "center": [100, 90],
+          "radius": 5,
+          "parentContourId": "geometry.outline"
+        }
+      },
+      "dimension.hole-1": {
+        "type": "dimDiameter",
+        "layer": "DIM",
+        "properties": {
+          "chordPoint": [95, 90],
+          "farChordPoint": [105, 90],
+          "leaderLength": 8
+        }
+      }
+    }
+  }
+}

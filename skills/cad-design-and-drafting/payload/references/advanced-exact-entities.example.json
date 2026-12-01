@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "kind": "plan",
+  "instruction": "Create the fully bound engineering drawing without changing the declared geometry or annotations.",
+  "sourceFiles": [],
+  "requirements": {
+    "command": "draw",
+    "outputs": ["dxf"],
+    "requiredOutputPaths": ["advanced-example.dxf"],
+    "requiredDocument": {
+      "unit": "mm",
+      "standard": "enterprise",
+      "precision": 0.01,
+      "angleUnit": "deg"
+    },
+    "requiredEntityIds": [
+      "layout.sheet-1",
+      "geometry.boundary",
+      "geometry.spline",
+      "section.hatch",
+      "dimension.angle",
+      "title.sheet-1",
+      "annotation.weld"
+    ],
+    "exactEntityTypes": {
+      "layout.sheet-1": "layout",
+      "geometry.boundary": "polyline2d",
+      "geometry.spline": "spline",
+      "section.hatch": "hatch",
+      "dimension.angle": "dimAngular",
+      "title.sheet-1": "titleBlock",
+      "annotation.weld": "weldSymbol"
+    },
+    "requiredDimensionIds": ["dimension.angle"],
+    "exactEntities": {
+      "layout.sheet-1": {
+        "type": "layout",
+        "layer": "PAPER",
+        "properties": {
+          "name": "S1",
+          "paperSize": "A3",
+          "scale": 1,
+          "orientation": "landscape"
+        }
+      },
+      "geometry.boundary": {
+        "type": "polyline2d",
+        "layer": "OUTLINE",
+        "properties": {
+          "vertices": [[0, 0], [80, 0], [80, 40], [0, 40]],
+          "closed": true
+        }
+      },
+      "geometry.spline": {
+        "type": "spline",
+        "layer": "OUTLINE",
+        "properties": {
+          "fitPoints": [[0, 0], [20, 15], [40, 0]]
+        }
+      },
+      "section.hatch": {
+        "type": "hatch",
+        "layer": "HATCH",
+        "properties": {
+          "patternName": "ANSI31",
+          "boundaryIds": ["geometry.boundary"]
+        }
+      },
+      "dimension.angle": {
+        "type": "dimAngular",
+        "layer": "DIM",
+        "properties": {
+          "vertex": [100, 0],
+          "first": [130, 0],
+          "second": [100, 30],
+          "arcPosition": [112, 12],
+          "toleranceMode": "symmetric",
+          "toleranceUpper": 0.1,
+          "toleranceLower": -0.1,
+          "tolerancePrecisionDigits": 2
+        }
+      },
+      "title.sheet-1": {
+        "type": "titleBlock",
+        "layer": "TITLE",
+        "properties": {
+          "layout": "S1",
+          "name": "TITLE-S1",
+          "insertionPoint": [300, 20],
+          "attributes": {
+            "SHEET": "1/1",
+            "TITLE": "BRACKET",
+            "REV": "A"
+          },
+          "fallbackWidth": 100,
+          "fallbackHeight": 20,
+          "requireNewDefinition": true
+        }
+      },
+      "annotation.weld": {
+        "type": "weldSymbol",
+        "layer": "ANNOTATION",
+        "properties": {
+          "semanticId": "annotation.weld",
+          "viewId": "view.front",
+          "jointSemanticId": "joint.main",
+          "arrowPoints": [{"x": 10, "y": 10}, {"x": 30, "y": 50}],
+          "referenceLineEnd": {"x": 90, "y": 50},
+          "arrowSide": {
+            "weldType": "fillet",
+            "size": 6,
+            "length": null,
+            "pitch": null,
+            "contour": null,
+            "finish": null
+          },
+          "otherSide": null,
+          "allAround": false,
+          "fieldWeld": false,
+          "process": null,
+          "procedureReference": null,
+          "loweringMode": "portableCompound",
+          "displayText": "FILLET 6"
+        }
+      }
+    }
+  }
+}

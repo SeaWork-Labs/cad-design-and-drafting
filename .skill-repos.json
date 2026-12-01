@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "根据描述、尺寸或现有图纸创建与修改二维 CAD 工程图，输出可编辑 DWG、DXF 和多页 PDF，并检查保存后的图元、尺寸与打印结果。"
+}

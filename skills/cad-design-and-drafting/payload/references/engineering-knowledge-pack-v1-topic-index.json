@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "geometryWriteAllowed": false,
+  "topics": [
+    {
+      "id": "bearing-fit",
+      "summary": "轴承配合与初始、安装后、运行游隙的区别；温差及过盈的影响",
+      "path": "engineering-knowledge-pack-v1-topic-bearing-fit.md",
+      "sha256": "62b9518abb98a0bb4bb2d8060bdc595e8403aaf7119dc3b2499bd0a2a83a5b3c",
+      "bytes": 1913
+    },
+    {
+      "id": "bend-development",
+      "summary": "折弯展开、K 因子、内外尺寸与回弹：先确定工艺再计算",
+      "path": "engineering-knowledge-pack-v1-topic-bend-development.md",
+      "sha256": "316fb49db8d3770e7f6a6dc9a1ac89cf9a4b157094e70e8f2fb423a354bbd66e",
+      "bytes": 2073
+    },
+    {
+      "id": "dimensional-metrology",
+      "summary": "尺寸测量温度、热膨胀与不确定度；公差不等于测量能力",
+      "path": "engineering-knowledge-pack-v1-topic-dimensional-metrology.md",
+      "sha256": "7ce0aa6e6fdfd36f1d1c8b3d28b7572e4faf8ec33f717fd1c1428d93aba7cddc",
+      "bytes": 2020
+    },
+    {
+      "id": "drilling-parameters",
+      "summary": "钻削速度、进给与纯切削时间的几何换算；不选择材料切削参数",
+      "path": "engineering-knowledge-pack-v1-topic-drilling-parameters.md",
+      "sha256": "0a97d90e13abbe15d99ac73687a7e03e730e78257b5d36210da0fbb25ac96128",
+      "bytes": 3537
+    },
+    {
+      "id": "length-units",
+      "summary": "英寸与毫米的精确换算；尺寸、上下偏差和面积体积的一致单位",
+      "path": "engineering-knowledge-pack-v1-topic-length-units.md",
+      "sha256": "ca10e9b25a772cca9f3ce5da4ec72830d49a3790e05871a4cb9a61f384ebd5bb",
+      "bytes": 1605
+    },
+    {
+      "id": "sheet-metal-features",
+      "summary": "钣金孔、翻边和折弯附近特征：供应商参数的适用边界",
+      "path": "engineering-knowledge-pack-v1-topic-sheet-metal-features.md",
+      "sha256": "0d8f20dcb13103a5b7db0b0b430eea051b62969c0da619c0a535ee6d608021a7",
+      "bytes": 2033
+    },
+    {
+      "id": "weld-distortion",
+      "summary": "焊接定位、接头间隙、分段与平衡顺序；避免把建议当焊接规程",
+      "path": "engineering-knowledge-pack-v1-topic-weld-distortion.md",
+      "sha256": "373200bbfaaea277d486317a62b3a42857f96b3274e331d0425d5ce75e79903c",
+      "bytes": 1839
+    }
+  ]
+}

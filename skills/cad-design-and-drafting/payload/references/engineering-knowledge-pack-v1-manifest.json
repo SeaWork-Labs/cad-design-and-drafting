@@ -1,0 +1,13 @@
+{
+  "$schema": "knowledge-pack.schema.json",
+  "schemaVersion": 1,
+  "packId": "enterprise-neutral-mechanical",
+  "version": "1.5.1",
+  "effectiveDate": "2026-09-10",
+  "content": {
+    "topicIndex": {
+      "path": "engineering-knowledge-pack-v1-topic-index.json",
+      "sha256": "1b1f8557ee2c4710a498f117f1bc066f97f603ee92ed1061a90c5f151c5cb2e5"
+    }
+  }
+}
